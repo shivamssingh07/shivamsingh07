@@ -1,4 +1,4 @@
-# shivamsingh07# 💫 About Me:
+💫 About Me:
 🔭 I’m currently working on:<br>Data Analytics Projects using Python, SQL, Power BI & Excel<br><br>👯 I’m looking to collaborate on:<br>Data Analytics, Machine Learning and Open Source Projects<br><br>🤝 I’m looking for help with:<br>Advanced Machine Learning, MLOps and Cloud Technologies<br><br>🌱 I’m currently learning:<br>Data Science, Machine Learning, Deep Learning and Generative AI<br><br>💬 Ask me about:<br>Python, SQL, Power BI, Excel, Data Visualization and Data Analysis<br><br>⚡ Fun fact:<br>I love turning raw data into meaningful insights and interactive dashboards.
 
 
